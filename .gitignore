@@ -28,3 +28,5 @@ local.docker-compose.yml
 
 # IDEs
 .idea/
+config.bat
+node_modules
